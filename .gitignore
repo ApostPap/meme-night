@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules
+dist
+build
+.gradle
+
+# Secrets and machine-specific settings: never commit these
+.env
+.env.*
+!.env.example
+.vercel
+local.properties
+*.jks
+*.keystore
+*.pem
+
+# Photos and deck data (they live on the server, not in git)
+data
+import
+
+# Editor and tool caches
+.idea
+*.iml
+.impeccable
+.DS_Store

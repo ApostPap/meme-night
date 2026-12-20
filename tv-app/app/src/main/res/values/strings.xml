@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meme Night</string>
+    <string name="connecting">Opening Meme Night…</string>
+    <string name="offline">Can\'t reach Meme Night. Check the TV\'s internet connection.\nTrying again in a few seconds…</string>
+</resources>

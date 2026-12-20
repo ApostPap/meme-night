@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="table">#FF1F2BC9</color>
+    <color name="marker">#FFFFD000</color>
+    <color name="mist">#FFC3C8FF</color>
+</resources>

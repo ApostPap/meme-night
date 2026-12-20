@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same cobalt as the game, so there's no white flash while the page loads. -->
+    <style name="Theme.MemeNight" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/table</item>
+        <item name="android:colorAccent">@color/marker</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

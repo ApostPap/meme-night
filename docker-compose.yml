@@ -1,0 +1,33 @@
+# Meme Night on the mini PC: the game server, plus (optionally) a Cloudflare Tunnel.
+#
+#   cp server/.env.example server/.env      # set ADMIN_PASSWORD and ALLOWED_ORIGINS
+#   docker compose up -d --build            # server only (cloudflared already runs on the mini PC)
+#   docker compose --profile tunnel up -d   # server + tunnel (put TUNNEL_TOKEN in ./.env first)
+#
+# Photos and decks are stored in ./data next to this file.
+services:
+  server:
+    build: ./server
+    restart: unless-stopped
+    env_file: ./server/.env
+    environment:
+      DATA_DIR: /data
+      PORT: 3001
+    volumes:
+      - ./data:/data
+      # Drop folders of photos here, then:
+      #   docker compose exec server node scripts/import-folder.js "/import/<folder>"
+      - ./import:/import:ro
+    ports:
+      - "3001:3001"
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    profiles: ["tunnel"]
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      # From Cloudflare Zero Trust > Networks > Tunnels. Only read when the tunnel profile is on.
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:-}
+    depends_on:
+      - server
