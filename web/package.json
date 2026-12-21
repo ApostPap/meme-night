@@ -2,6 +2,7 @@
   "name": "meme-night-web",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "TV screen, phone controller and deck manager for Meme Night. Deployed to Vercel.",
   "type": "module",
   "scripts": {

@@ -248,3 +248,7 @@ the public JavaScript anyway), but it's still set in Vercel rather than in the r
 - **Photo privacy:** photo addresses are random and unlisted, but anyone who has one can open it. Only the deck list (names and counts) is public. Uploading, editing and deleting need the password.
 - **Running games live in memory.** Restarting the server ends games in progress. Decks and photos are on disk and stay.
 - **Fonts:** meme text uses Anton. Greek and Cyrillic captions fall back to Fira Sans Extra Condensed, which only downloads when those letters appear.
+
+## License
+
+[MIT](LICENSE). The caption files in `decks/` are covered by it too.

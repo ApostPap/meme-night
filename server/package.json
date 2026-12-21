@@ -2,6 +2,7 @@
   "name": "meme-night-server",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Game server, deck storage and image host for Meme Night. Runs on the mini PC behind Cloudflare Tunnel.",
   "type": "module",
   "engines": {
