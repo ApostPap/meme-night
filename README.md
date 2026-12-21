@@ -3,6 +3,8 @@
 A party game for captioning your own photos. One screen (TV, projector or laptop) shows the photo,
 everyone plays from their phone, and the funniest caption wins the round.
 
+![The TV after a round: the winning caption printed on the photo, the other captions and the scores](docs/screenshots/tv-result.png)
+
 - **Your photos.** Upload them from the decks page (works from a phone's camera roll too), or copy a folder onto the mini PC and import it with one command.
 - **Phones are the controllers.** Scan the QR code on the TV, type a name and you're in. No app or account needed.
 - **Two ways to play.** Each round shows a photo and everyone plays a caption, or shows a caption and everyone plays the photo that fits it best from a hand of photos.
@@ -13,6 +15,29 @@ everyone plays from their phone, and the funniest caption wins the round.
 It's self-hosted: the web app goes on Vercel (free tier is plenty) and the game server runs on a computer you own.
 This README calls that computer "the mini PC", but anything always on that runs Docker or Node 22 works.
 The repo ships no photos, only caption sets (see [Caption decks](#caption-decks)), so bring your own.
+
+## Screenshots
+
+**On the TV**
+
+| | |
+|---|---|
+| ![TV lobby with the QR code, room code, players and game settings](docs/screenshots/tv-lobby.png) | ![TV during judging: the photo and the captions everyone played](docs/screenshots/tv-judging.png) |
+| The lobby: scan the QR code, the host picks the deck and rules | Judging: everyone's captions, face up |
+| ![TV in a caption-first round: one caption and the photos everyone played for it](docs/screenshots/tv-judging-caption.png) | ![TV at the end of the game: the winner, final scores and the night's winning memes](docs/screenshots/tv-gameover.png) |
+| Caption-first rounds: everyone plays a photo (captions in any language) | Game over: final scores and the night's best memes |
+
+**On the phones**
+
+<p>
+  <img src="docs/screenshots/phone-submit.png" width="24%" alt="Phone: pick a caption card from your hand">
+  <img src="docs/screenshots/phone-judging-vote.png" width="24%" alt="Phone: vote for the funniest caption">
+  <img src="docs/screenshots/phone-submit-caption.png" width="24%" alt="Phone: pick the photo that fits the caption">
+  <img src="docs/screenshots/phone-result.png" width="24%" alt="Phone: the round's winner">
+</p>
+
+Pick a caption, vote for the funniest, play a photo for a caption, see who won.
+The photos in these screenshots are the placeholder drawings from the built-in preview page (`/preview` in dev mode).
 
 ## Quick start (one computer, 2 minutes)
 
